@@ -1,0 +1,92 @@
+[
+  {
+    "id": "pre",
+    "nome": "Pré-História",
+    "periodo": "300 mil anos atrás a c. 3000 a.C.",
+    "contexto": "Bandos de caçadores dominam o fogo, espalham-se pelo planeta e, já no fim do período, inventam a agricultura e as primeiras aldeias."
+  },
+  {
+    "id": "civ",
+    "nome": "Primeiras civilizações",
+    "periodo": "c. 3000 a 800 a.C.",
+    "contexto": "Escrita, cidades, faraós e palácios de bronze. Boa parte do que o cinema conta daqui vem de épicos e textos religiosos."
+  },
+  {
+    "id": "gre",
+    "nome": "Grécia, Pérsia e China antigas",
+    "periodo": "800 a 200 a.C.",
+    "contexto": "Pólis gregas, o império persa, Alexandre, os Máurias na Índia e a unificação da China."
+  },
+  {
+    "id": "rom",
+    "nome": "Roma e o mundo romano",
+    "periodo": "200 a.C. a 476 d.C.",
+    "contexto": "De república a império, Roma domina o Mediterrâneo. Surge o cristianismo e, na China, a dinastia Han dá lugar aos Três Reinos."
+  },
+  {
+    "id": "alta",
+    "nome": "Alta Idade Média",
+    "periodo": "476 a 1000",
+    "contexto": "O Ocidente se fragmenta em reinos, o islã nasce e se expande, os vikings navegam e a China Tang vive seu esplendor."
+  },
+  {
+    "id": "baixa",
+    "nome": "Baixa Idade Média",
+    "periodo": "1000 a 1453",
+    "contexto": "Cruzadas, catedrais, o império mongol, a Peste Negra e a Guerra dos Cem Anos."
+  },
+  {
+    "id": "ren",
+    "nome": "Renascimento e Reforma",
+    "periodo": "1450 a 1600",
+    "contexto": "A imprensa, os ateliês italianos e Lutero abalam as certezas da Europa. O Japão atravessa um século de guerra civil."
+  },
+  {
+    "id": "nav",
+    "nome": "Navegações e conquista",
+    "periodo": "1492 a 1620",
+    "contexto": "Europeus chegam às Américas. Impérios indígenas caem e começa a colonização, inclusive a do Brasil."
+  },
+  {
+    "id": "abs",
+    "nome": "Reis, colônias e Iluminismo",
+    "periodo": "1600 a 1789",
+    "contexto": "Cortes absolutistas de um lado; do outro, escravidão, missões e quilombos. As ideias que derrubarão tudo isso já circulam."
+  },
+  {
+    "id": "rev",
+    "nome": "Revoluções e impérios",
+    "periodo": "1789 a 1850",
+    "contexto": "A Revolução Francesa e Napoleão sacodem a Europa, a corte portuguesa foge para o Rio e as Américas lutam por independência e abolição."
+  },
+  {
+    "id": "ind",
+    "nome": "Era industrial",
+    "periodo": "1850 a 1914",
+    "contexto": "Fábricas, ferrovias e greves. EUA em guerra civil, Itália unificada, Japão modernizado e o Brasil trocando o Império pela República."
+  },
+  {
+    "id": "pg",
+    "nome": "Grande Guerra e entreguerras",
+    "periodo": "1914 a 1939",
+    "contexto": "Trincheiras, Revolução Russa, crise de 1929 e a ascensão do fascismo. No Brasil, o cangaço e a Era Vargas."
+  },
+  {
+    "id": "sg",
+    "nome": "Segunda Guerra Mundial",
+    "periodo": "1939 a 1945",
+    "contexto": "O conflito mais letal da história, o Holocausto e a bomba atômica. O Brasil envia a FEB para a Itália."
+  },
+  {
+    "id": "gf",
+    "nome": "Guerra Fria e descolonização",
+    "periodo": "1945 a 1991",
+    "contexto": "Duas superpotências, corrida espacial, independências na África e na Ásia, ditaduras na América Latina."
+  },
+  {
+    "id": "hj",
+    "nome": "Mundo contemporâneo",
+    "periodo": "1991 até hoje",
+    "contexto": "Internet, globalização, terrorismo, crises financeiras e desigualdade: a história que ainda estamos vivendo."
+  }
+]
