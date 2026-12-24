@@ -4,10 +4,11 @@
   "version": "1.0.0",
   "type": "module",
   "engines": {
-    "node": ">=22"
+    "node": ">=22.9"
   },
   "scripts": {
     "dev": "vite",
+    "prebuild": "node --env-file-if-exists=.env scripts/buscar-capas.mjs --build",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
     "capas": "node --env-file=.env scripts/buscar-capas.mjs"

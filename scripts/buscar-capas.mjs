@@ -1,11 +1,16 @@
 // Busca no TMDB o cartaz de cada filme e grava src/data/capas.json.
 //   npm run capas             só os que ainda não têm capa
 //   npm run capas -- --todas  refaz tudo
+// Também roda antes do build (--build); ali, sem token, segue com as capas que já existem.
 // Resultado errado? Ponha o id certo do TMDB em src/data/correcoes.json: { "id-do-filme": 1234 }
 import { readFile, writeFile } from 'node:fs/promises'
 
 const token = process.env.TMDB_TOKEN
 if (!token) {
+  if (process.argv.includes('--build')) {
+    console.warn('AVISO: sem TMDB_TOKEN, o build segue sem buscar capas novas.')
+    process.exit(0)
+  }
   console.error('Falta o TMDB_TOKEN. Copie .env.example para .env e cole o token de leitura da API.')
   process.exit(1)
 }

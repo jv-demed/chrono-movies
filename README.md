@@ -4,7 +4,7 @@ Linha do tempo com 15 épocas e 142 filmes ambientados nelas, da Pré-História 
 
 ## Rodar
 
-Precisa de Node 22 ou mais novo.
+Precisa de Node 22.9 ou mais novo.
 
 ```bash
 npm install
@@ -41,6 +41,8 @@ Os filmes ficam em `src/data/filmes.json`, na ordem em que aparecem.
 
 ## Publicar
 
-`npm run build` gera `dist/`, um site estático que serve em qualquer hospedagem.
+`npm run build` gera `dist/`, um site estático que serve em qualquer hospedagem. Antes, ele busca no TMDB as capas que faltam, se houver `TMDB_TOKEN`.
+
+Na Vercel: em **Settings > Environment Variables**, crie `TMDB_TOKEN` com o API Read Access Token e faça um novo deploy. Não use o prefixo `VITE_`, que exporia o token no navegador.
 
 O TMDB pede crédito com o logo dele. O texto já está no rodapé; baixe um dos [logos aprovados](https://www.themoviedb.org/about/logos-attribution) e salve como `public/tmdb.svg` para ele aparecer. A API é gratuita para uso não comercial.
