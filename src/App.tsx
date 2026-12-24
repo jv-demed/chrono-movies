@@ -24,9 +24,14 @@ export default function App() {
       }),
     [filtro, marcas],
   )
-  const secoes = epocas
-    .map((epoca) => ({ epoca, lista: visiveis.filter((f) => f.epoca === epoca.id) }))
-    .filter((s) => s.lista.length > 0)
+  const secoes = useMemo(
+    () =>
+      epocas
+        .map((epoca) => ({ epoca, lista: visiveis.filter((f) => f.epoca === epoca.id) }))
+        .filter((s) => s.lista.length > 0),
+    [visiveis],
+  )
+  const epocasVisiveis = useMemo(() => secoes.map((s) => s.epoca), [secoes])
 
   // a página é montada no cliente, então a âncora da URL precisa de uma ajuda na primeira carga
   useEffect(() => {
@@ -60,12 +65,12 @@ export default function App() {
             naquele contexto.
           </p>
         </div>
-        <Rolo epocas={secoes.map((s) => s.epoca)} resumo={resumo} />
+        <Rolo epocas={epocasVisiveis} resumo={resumo} />
       </header>
 
-      <Filtros filtro={filtro} onChange={setFiltro} onSortear={sortear} />
+      <Filtros filtro={filtro} epocas={epocasVisiveis} onChange={setFiltro} onSortear={sortear} />
 
-      <div className="largura aviso" aria-live="polite">
+      <div className="largura aviso" id="resultados" aria-live="polite">
         {visiveis.length === 0 ? (
           <p>
             Nenhum filme com esses filtros. <button onClick={() => setFiltro(VAZIO)}>Limpar filtros</button>
