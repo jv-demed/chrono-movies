@@ -1,4 +1,4 @@
-# História da humanidade em filmes
+# Chrono Movies
 
 Linha do tempo com 15 épocas e 142 filmes ambientados nelas, da Pré-História até hoje. React, TypeScript e Vite, com cartazes do [TMDB](https://www.themoviedb.org/).
 

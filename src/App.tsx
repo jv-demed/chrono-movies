@@ -59,10 +59,10 @@ export default function App() {
     <>
       <header>
         <div className="largura">
-          <h1>História da humanidade em filmes</h1>
+          <h1>Chrono Movies</h1>
           <p>
-            Filmes para cada época, na ordem em que a trama acontece. Vale ficção: o que conta é a história se passar
-            naquele contexto.
+            A história da humanidade em filmes, na ordem em que a trama acontece. Vale ficção: o que conta é a história
+            se passar no contexto da época.
           </p>
         </div>
         <Rolo epocas={epocasVisiveis} resumo={resumo} />
